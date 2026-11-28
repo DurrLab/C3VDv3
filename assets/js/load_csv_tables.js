@@ -10,6 +10,9 @@ document.addEventListener('DOMContentLoaded', () => {
     { id: 'screening-videos-table',   csv: 'assets/data/C3VDv2_data_summary_screening.csv',    withOld: false },
     { id: 'models-table',   csv: 'assets/data/C3VDv2_data_summary_models.csv',    withOld: false },
 
+    // C3VD-DEFCOL clips: direct Dataverse links built from the "File ID" column (doi:10.7281/T18SPL8G)
+    { id: 'defcol-videos-table', csv: 'assets/data/C3VD-DEFCOL_data_summary.csv', withOld: false, directDownload: true },
+
     // NEW: Original C3VD tables (CSVs you generated earlier)
     { id: 'orig-registered-table', csv: 'assets/data/C3VD_data_summary_registered.csv', withOld: true },
     { id: 'orig-screening-table',  csv: 'assets/data/C3VD_data_summary_screening.csv',  withOld: true },
@@ -19,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
   tables.forEach(cfg => populateTable(cfg));
 });
 
-function populateTable({ id, csv, withOld }) {
+function populateTable({ id, csv, withOld, directDownload = false }) {
   const tbody = document.querySelector(`#${id} tbody`);
   if (!tbody) return;
 
@@ -65,9 +68,10 @@ function populateTable({ id, csv, withOld }) {
         headers.forEach((h, i) => {
           // 👉 Skip the CSV column called “Video Name”
           if (h === 'video name') return;
-          else if (h === 'download') return;
+          else if (h === 'download' || h === 'file id') return;
           else if (h === 'preview') {
-            const ytId     = cols[i]; // e.g. "esEBiCIfDUY"
+            const ytId     = (cols[i] || '').trim(); // e.g. "esEBiCIfDUY"
+            if (!ytId) { cells.push('<td></td>'); return; }
             cells.push(
               `<td data-youtube="${ytId}" class="preview-cell" style="cursor:pointer;">
                  <span style="text-decoration:underline;">Preview</span>
@@ -85,8 +89,13 @@ function populateTable({ id, csv, withOld }) {
         });
 
         const vidName = cols[idx('Video Name')]?.toLowerCase() ?? '';
-        const label     = `${vidName}.zip`;
-        cells.push(`<td><a href="#">${label}</a></td>`);
+        if (directDownload) {
+          const fileId = cols[idx('File ID')]?.trim();
+          cells.push(`<td style="white-space: nowrap;"><a href="https://archive.data.jhu.edu/api/access/datafile/${fileId}">${vidName}.tar.gz</a></td>`);
+        } else {
+          const label     = `${vidName}.zip`;
+          cells.push(`<td><a href="#">${label}</a></td>`);
+        }
 
         if (withOld && idx('old name') === -1) {
           // Add blank Old-Name cell so column count matches header

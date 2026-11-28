@@ -43,3 +43,8 @@ a:hover {
   border: 0px;
 }
 
+
+/* No border under the last table row, so it does not look like an empty row above the section <hr> */
+.table > tbody > tr:last-child > td {
+  border-bottom: 0;
+}
