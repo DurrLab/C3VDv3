@@ -11,9 +11,10 @@
     </tr>
 </table>
 
-This repository contains the rendering and deformation code used in *C3VD-DEFCOL: A Deformable Colonoscopy Dataset with Time-Resolved 3D Ground Truth and Realistic Appearance*.
+This repository contains the rendering and deformation code used in *C3VD-DEFCOL: A Deformable Colonoscopy Dataset with Time-Resolved 3D Ground Truth and Realistic Appearance* (NeurIPS 2026 Datasets and Benchmarks Track).
 
 ### ArXiv Link : [https://arxiv.org/abs/2606.07891](https://arxiv.org/abs/2606.07891)
+### NeurIPS 2026 : [Poster](https://neurips.cc/virtual/2026/loc/atlanta/poster/139182)
 ### Project Page : [https://durrlab.github.io/C3VDv3/](https://durrlab.github.io/C3VDv3/)
 ### Dataset : [JHU Dataverse](https://archive.data.jhu.edu/dataset.xhtml?persistentId=doi:10.7281/T18SPL8G)
 
