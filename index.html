@@ -120,75 +120,84 @@
     <div>
         <iframe allowfullscreen frameborder="0" src="https://www.youtube-nocookie.com/embed/blsry5ShjJA?rel=0&modestbranding=1&autohide=1&showinfo=0" width="1015" height="540"></iframe>
     </div> -->
-    <!-- Video 1 -->
-    <p style="margin-bottom: 4px;"><span style="color: rgb(13, 13, 13);"><b>Colonoscopy Video with Vascularity and Deformation</b></span><br></p>
-    <div>
-        <iframe allowfullscreen frameborder="0" src="https://www.youtube-nocookie.com/embed/lDq9C-A8iO8?rel=0&controls=0&modestbranding=1&autohide=1&showinfo=0" width="1015" height="590"></iframe>
-    </div>
-    
-    <!-- Video 2 -->
-    <p style="margin-bottom: 4px;"><span style="color: rgb(13, 13, 13);"><b>Forward and Backward Camera Motion</b></span><br></p>
-    <div>
-        <iframe allowfullscreen frameborder="0" src="https://www.youtube-nocookie.com/embed/Ptx18fwDxdc?rel=0&modestbranding=1&autohide=1&showinfo=0" width="1015" height="590"></iframe>
-    </div>
-
-     <!-- Video 3 -->
-     <p style="margin-bottom: 4px; margin-top: 30px;"><span style="color: rgb(13, 13, 13);"><b>High Deformation with Mucosal Artifacts</b></span><br></p>
-     <div>
-         <iframe allowfullscreen frameborder="0" src="https://www.youtube-nocookie.com/embed/wePHZEFvF9s?rel=0&modestbranding=1&autohide=1&showinfo=0" width="1015" height="590"></iframe>
-     </div>
-   
-
-    <!-- Video 4 -->
-    <p style="margin-bottom: 4px; margin-top: 30px;"><span style="color: rgb(13, 13, 13);"><b>Cecum En Face View</b></span><br></p>
-    <div>
-        <iframe allowfullscreen frameborder="0" src="https://www.youtube-nocookie.com/embed/7bCWyQyueo0?rel=0&modestbranding=1&autohide=1&showinfo=0" width="1015" height="590"></iframe>
-    </div>
-
-    <!-- Video 5 -->
-    <p style="margin-bottom: 4px; margin-top: 30px;"><span style="color: rgb(13, 13, 13);"><b>En face to down the barrel motion</b></span><br></p>
-    <div>
-        <iframe allowfullscreen frameborder="0" src="https://www.youtube-nocookie.com/embed/phvrrZ__5ko?rel=0&modestbranding=1&autohide=1&showinfo=0" width="1015" height="590"></iframe>
-    </div>
-
-    <hr>
+    <!-- Deformation series: same trajectory at four deformation levels (2x2, synchronized) -->
     <div class="row text-center">
-        <p style="margin-bottom: 1px; margin-top: 30px;"><span style="color: rgb(13, 13, 13);"><b>Synchronized polyp video pair with different textures and deformation level</b></span><br></p>
+        <p style="margin-bottom: 1px;"><span style="color: rgb(13, 13, 13);"><b>Colon Trajectory at Four Deformation Levels: Rigid, Low, Medium, and High</b></span><br></p>
         <div class="text-center" style="margin-top: 1px; margin-bottom: 4px">
-            <button id="playButton" class="btn btn-primary">Play Both Videos</button>
+            <button class="btn btn-primary sync-play" data-group="series">Play All Four Videos</button>
         </div>
-        
-        <!-- Video 1 -->
+
         <div class="col-md-6">
-            <iframe id="video1" allowfullscreen frameborder="0" 
-                src="https://www.youtube-nocookie.com/embed/WVh8Z1m7MFI?rel=0&controls=0&modestbranding=1&autohide=1&showinfo=0&enablejsapi=1" 
-                width="560" height="345">
+            <p style="margin-bottom: 2px;">Rigid</p>
+            <iframe class="sync-series" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen frameborder="0"
+                src="https://www.youtube-nocookie.com/embed/AdcX5ZuFhAw?rel=0&modestbranding=1&autohide=1&showinfo=0&enablejsapi=1&playsinline=1"
+                style="width: 100%; height: auto; aspect-ratio: 560 / 345;">
             </iframe>
         </div>
-    
-        <!-- Video 2 -->
         <div class="col-md-6">
-            <iframe id="video2" allowfullscreen frameborder="0" 
-                src="https://www.youtube-nocookie.com/embed/fqvDGRxzBZI?rel=0&modestbranding=1&autohide=1&showinfo=0&enablejsapi=1" 
-                width="560" height="345">
+            <p style="margin-bottom: 2px;">Low Peristalsis</p>
+            <iframe class="sync-series" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen frameborder="0"
+                src="https://www.youtube-nocookie.com/embed/yGc5V9EJQVU?rel=0&modestbranding=1&autohide=1&showinfo=0&enablejsapi=1&playsinline=1"
+                style="width: 100%; height: auto; aspect-ratio: 560 / 345;">
+            </iframe>
+        </div>
+        <div class="col-md-6" style="margin-top: 10px;">
+            <p style="margin-bottom: 2px;">Medium Peristalsis</p>
+            <iframe class="sync-series" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen frameborder="0"
+                src="https://www.youtube-nocookie.com/embed/ZkfNhbn4wtA?rel=0&modestbranding=1&autohide=1&showinfo=0&enablejsapi=1&playsinline=1"
+                style="width: 100%; height: auto; aspect-ratio: 560 / 345;">
+            </iframe>
+        </div>
+        <div class="col-md-6" style="margin-top: 10px;">
+            <p style="margin-bottom: 2px;">High Peristalsis</p>
+            <iframe class="sync-series" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen frameborder="0"
+                src="https://www.youtube-nocookie.com/embed/HoLi_R6Xla0?rel=0&modestbranding=1&autohide=1&showinfo=0&enablejsapi=1&playsinline=1"
+                style="width: 100%; height: auto; aspect-ratio: 560 / 345;">
             </iframe>
         </div>
     </div>
-    
-    <!-- Play Button -->
-    
-    
-    <script>
-        // Synchronize video playback
-        document.getElementById('playButton').addEventListener('click', function () {
-            const video1 = document.getElementById('video1').contentWindow;
-            const video2 = document.getElementById('video2').contentWindow;
-    
-            // Send play commands to both videos
-            video1.postMessage('{"event":"command","func":"playVideo","args":""}', '*');
-            video2.postMessage('{"event":"command","func":"playVideo","args":""}', '*');
-        });
-    </script>
+
+    <!-- Video: high deformation -->
+    <p style="margin-bottom: 4px; margin-top: 30px;"><span style="color: rgb(13, 13, 13);"><b>High-Magnitude Deformation</b></span><br></p>
+    <div>
+        <iframe allowfullscreen frameborder="0" src="https://www.youtube-nocookie.com/embed/KFOU8We1ej0?rel=0&modestbranding=1&autohide=1&showinfo=0" width="1015" height="590"></iframe>
+    </div>
+
+    <!-- Video: polyp -->
+    <p style="margin-bottom: 4px; margin-top: 30px;"><span style="color: rgb(13, 13, 13);"><b>Polyp with Low Peristalsis</b></span><br></p>
+    <div>
+        <iframe allowfullscreen frameborder="0" src="https://www.youtube-nocookie.com/embed/7PP-oocihFs?rel=0&modestbranding=1&autohide=1&showinfo=0" width="1015" height="590"></iframe>
+    </div>
+
+    <!-- Video: cecum en face -->
+    <p style="margin-bottom: 4px; margin-top: 30px;"><span style="color: rgb(13, 13, 13);"><b>En Face Cecum View</b></span><br></p>
+    <div>
+        <iframe allowfullscreen frameborder="0" src="https://www.youtube-nocookie.com/embed/z6xQ2gxKIcA?rel=0&modestbranding=1&autohide=1&showinfo=0" width="1015" height="590"></iframe>
+    </div>
+    <hr>
+    <!-- Texture pair: same video, two sim2real appearances (synchronized) -->
+    <div class="row text-center">
+        <p style="margin-bottom: 1px; margin-top: 30px;"><span style="color: rgb(13, 13, 13);"><b>Videos Rendered with Different Textures</b></span><br></p>
+        <div class="text-center" style="margin-top: 1px; margin-bottom: 4px">
+            <button class="btn btn-primary sync-play" data-group="texture">Play Both Videos</button>
+        </div>
+
+        <div class="col-md-6">
+            <iframe class="sync-texture" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen frameborder="0"
+                src="https://www.youtube-nocookie.com/embed/yGc5V9EJQVU?rel=0&modestbranding=1&autohide=1&showinfo=0&enablejsapi=1&playsinline=1"
+                style="width: 100%; height: auto; aspect-ratio: 560 / 345;">
+            </iframe>
+        </div>
+        <div class="col-md-6">
+            <iframe class="sync-texture" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen frameborder="0"
+                src="https://www.youtube-nocookie.com/embed/ik3lSudBkXg?rel=0&modestbranding=1&autohide=1&showinfo=0&enablejsapi=1&playsinline=1"
+                style="width: 100%; height: auto; aspect-ratio: 560 / 345;">
+            </iframe>
+        </div>
+    </div>
+
+    <!-- Synchronized playback for the "sync-play" buttons; see the comments in the script -->
+    <script src="assets/js/sync-videos.js"></script>
 <!-- <hr>
     <p style="margin-bottom: 4px; margin-top: 30px;"><span style="color: rgb(13, 13, 13);"><b>Colon deformation video.</b></span><br></p>
     <div>
