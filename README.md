@@ -1,4 +1,4 @@
-# C3VD-DEFCOL - Colonoscopy 3D deformable video dataset with paired depth and sim2real
+# C3VD-DEFCOL: A Deformable Colonoscopy Dataset with Time-Resolved 3D Ground Truth and Realistic Appearance
 
 <table>
     <tr>
@@ -11,9 +11,13 @@
     </tr>
 </table>
 
-This repository contains the rendering code used in *Colonoscopy 3D deformable video dataset with paired depth and sim2real*.
+This repository contains the rendering and deformation code used in *C3VD-DEFCOL: A Deformable Colonoscopy Dataset with Time-Resolved 3D Ground Truth and Realistic Appearance*.
 
-### ArXiv Link : [https://arxiv.org/abs/2606.07891](https://arxiv.org/abs/2606.07891) | Dataset : COMING SOON
+### ArXiv Link : [https://arxiv.org/abs/2606.07891](https://arxiv.org/abs/2606.07891)
+### Project Page : [https://durrlab.github.io/C3VDv3/](https://durrlab.github.io/C3VDv3/)
+### Dataset : [JHU Dataverse](https://archive.data.jhu.edu/dataset.xhtml?persistentId=doi:10.7281/T18SPL8G)
+
+C3VD-DEFCOL builds on C3VDv2 and contains **248 videos** with **20,768 frames** from **19 colon geometries** (cecum through sigmoid). Every frame has sim2real RGB, depth, surface normals, optical flow, occlusion masks, camera poses, and time-stamped deforming 3D meshes. The videos span five deformation regimes: rigid, low/medium/high-magnitude peristalsis, and centerline shift.
 
 <img src="assets/aligned_prev_final.gif" alt="aligned review preview" width="100%" />
 
@@ -214,12 +218,19 @@ those rendered by the pipeline above), built on top of LTX-2. See
 [sim2real/README.md](./sim2real/README.md) for setup and usage. That directory
 is distributed under its own license; see `sim2real/LICENSE`.
 
-<!-- 
 ## Reference
 If you find our work useful in your research, please consider citing our paper:
 ```
-placeholder
+@misc{luk2026c3vddefcoldeformablecolonoscopydataset,
+      title={C3VD-DEFCOL: A Deformable Colonoscopy Dataset with Time-Resolved 3D Ground Truth and Realistic Appearance}, 
+      author={Ethan Luk and Mayank V. Golhar and Anthony Song and Raúl Iranzo and Víctor M. Batlle and Lalithkumar Seenivasan and José M. M. Montiel and Nicholas J. Durr},
+      year={2026},
+      eprint={2606.07891},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2606.07891}, 
+}
 ```
--->
+
 ## License
 This work is licensed under CC BY 4.0
